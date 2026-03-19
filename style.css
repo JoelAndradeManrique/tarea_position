@@ -1,0 +1,146 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding-bottom: 0;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+/* El Grid para alinear las 3 tarjetas */
+.news-grid {
+    align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 440px;
+}
+
+
+.card-header {
+    width: 100%;
+    position: relative;
+}
+
+.card-header img {
+     
+    width: 100%;
+    display: block;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* --- ELEMENTOS ABSOLUTOS --- */
+
+
+.date-badge {
+    position: absolute;
+    z-index: 1000;
+    top: 15px;
+    right: 15px;
+    background-color: #ff5722;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.date-badge .day {
+    font-size: 16px;
+}
+
+
+.category-badge {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: #ff5722;
+    color: white;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+.card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-body h3 {
+    margin: 0 0 20px 0;
+    font-size: 17px;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.4;
+}
+
+.more {
+    display: block;
+    text-align: right;
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+.all{
+    margin-top: 40px;
+    text-align: right;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.entrada {
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.footer {
+    background-color: #ff5722;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 18px;
+}
